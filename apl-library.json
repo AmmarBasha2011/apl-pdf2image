@@ -1,0 +1,20 @@
+{
+  "name": "pdf2image",
+  "package": "pdf2image",
+  "version": "1.0.0",
+  "title": "مكتبة pdf2image — مكتبة pdf2image للغة APL للغة APL",
+  "description": "مكتبة pdf2image للغة APL. كلمات عربية للغة APL تلف حزمة pdf2image.",
+  "entry": "pdf2image_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pdf2image"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pdf2image"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pdf2image"
+}
